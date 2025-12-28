@@ -1,0 +1,24 @@
+.main-box {
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    background-image: url("assets/benedikt-zinn-Aq4QdO4omoE-unsplash.jpg");
+    background-size: cover;
+    color: whitesmoke;
+    text-align: center;
+    display: block;
+}
+button {
+    background-color: orange;
+    width: 30%;
+    height: 8%;
+}
+
+h2 {
+    display: block;
+    text-align: left;
+}
+
+
+
+
